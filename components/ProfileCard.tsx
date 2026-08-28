@@ -152,7 +152,7 @@ export default function ProfileCard({ profileData }: Props) {
           <MyLink
             name="my github"
             Icon={AiFillGithub}
-            url="https://github.com/claerdev"
+            url="https://github.com/Heaven-TS"
           />
         </div>
       </div>

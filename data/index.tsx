@@ -41,13 +41,13 @@ export const socialMedia = [
     id: 1,
     Icon: AiFillGithub,
     label: "GitHub",
-    mediaUrl: "https://github.com/ClaerDev",
+    mediaUrl: "https://github.com/Heaven-TS",
   },
   {
     id: 3,
     Icon: AiOutlineMail,
     label: "Email",
-    mediaUrl: "mailto:tobeiokita35@gmail.com",
+    mediaUrl: "mailto:k.legend.dev@gmail.com",
   },
 ]
 
