@@ -266,7 +266,7 @@ export const worksData: WorkData[] = [
     description:
       "A production-grade AI SaaS platform with multi-model support, chat interface, and automated workflow orchestration. Built with Next.js and OpenAI APIs.",
     liveUrl: "https://jj-nextgen-ai.vercel.app/",
-    githubUrl: "https://github.com/ClaerDev/AI-MatrixAI",
+    githubUrl: "https://github.com/Heaven-TS/AI-Sass-platform",
     images: [
       { url: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=800&q=80" },
     ],
@@ -278,8 +278,8 @@ export const worksData: WorkData[] = [
     title: "MindForge — AI Productivity SaaS",
     description:
       "AI-powered productivity SaaS platform featuring intelligent note-taking, knowledge management, and automated content generation workflows.",
-    liveUrl: "https://mindforgee.vercel.app/",
-    githubUrl: "https://github.com/ClaerDev/Mindforge",
+    liveUrl: "https://takumi-ai-sass-django-project.vercel.app/",
+    githubUrl: "https://github.com/Heaven-TS/AI-Sass-Django-project",
     images: [
       { url: "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=800&q=80" },
     ],
@@ -291,8 +291,8 @@ export const worksData: WorkData[] = [
     title: "Lumore — AI UI/UX E-Commerce",
     description:
       "Modern AI-enhanced e-commerce experience with intelligent product recommendations, dynamic UI, and seamless checkout flow.",
-    liveUrl: "https://lumore.vercel.app/",
-    githubUrl: "https://github.com/ClaerDev/E-commerce-project",
+    liveUrl: "https://takumi-full-stack-ecommerce-lumore.vercel.app/",
+    githubUrl: "https://github.com/Heaven-TS/Full-stack-Ecommerce-Lumore",
     images: [
       { url: "https://api.microlink.io/?url=https://lumore.vercel.app/&screenshot=true&meta=false&embed=screenshot.url" },
     ],
@@ -305,7 +305,7 @@ export const worksData: WorkData[] = [
     description:
       "Retrieval-Augmented Generation system for document intelligence. Upload any document and chat with it using natural language powered by vector search.",
     liveUrl: "https://document-chat-system.vercel.app/",
-    githubUrl: "https://github.com/ClaerDev/document-chat-system",
+    githubUrl: "https://github.com/Heaven-TS/AI-document-chat-system",
     images: [
       { url: "https://images.unsplash.com/photo-1555421689-d68471e189f2?w=800&q=80" },
     ],
@@ -317,8 +317,8 @@ export const worksData: WorkData[] = [
     title: "ACE AI — LangChain Study Assistant",
     description:
       "Full-stack AI study assistant built with Next.js, FastAPI, LangChain, and Pinecone. Features document upload, chat, quiz and notes generation, and web search agent.",
-    liveUrl: "https://ace-ai-ashen.vercel.app",
-    githubUrl: "https://github.com/ClaerDev/nextjs-fastapi",
+    liveUrl: "https://takumi-ai-next-fast-api.vercel.app/",
+    githubUrl: "https://github.com/Heaven-TS/AI-Next-FastAPI",
     images: [
       { url: "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=800&q=80" },
     ],
@@ -330,8 +330,8 @@ export const worksData: WorkData[] = [
     title: "Video2Text — FastAPI AI Transcription",
     description:
       "AI-powered video-to-text transcription service built with FastAPI. Automatically extracts and transcribes audio from video files with high accuracy.",
-    liveUrl: "https://e-commerce.partners/video-to-text/",
-    githubUrl: "https://github.com/ClaerDev/video-2-ai",
+    liveUrl: "https://e-commerce.partners/video-to-text/?utm_campaign=video2text.de&utm_medium=rdhr",
+    githubUrl: "https://github.com/Heaven-TS/AI-video-to-text",
     images: [
       { url: "https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=800&q=80" },
     ],
@@ -344,8 +344,8 @@ export const worksData: WorkData[] = [
     title: "Wedding Site — Full Stack",
     description:
       "Elegant wedding website with RSVP management, event details, photo gallery, and guest coordination features. Clean modern design with smooth animations.",
-    liveUrl: "http://site-weding.netlify.app",
-    githubUrl: "https://github.com/ClaerDev/Wedding-site",
+    liveUrl: "https://takumi-wedding-site.vercel.app/",
+    githubUrl: "https://github.com/Heaven-TS/Wedding-site",
     images: [
       { url: "https://api.microlink.io/?url=https://site-weding.netlify.app/&screenshot=true&meta=false&embed=screenshot.url" },
     ],
@@ -357,8 +357,8 @@ export const worksData: WorkData[] = [
     title: "Modern E-Commerce Platform",
     description:
       "Fully responsive and modern e-commerce website with product listings, cart, checkout, and order management. Built for performance and scalability.",
-    liveUrl: "https://modern-commerce-site.netlify.app/",
-    githubUrl: "https://github.com/ClaerDev/-Fully-responsive-and-modern-eCommerce-website",
+    liveUrl: "https://takumi-full-stack-modern-ecommerce.vercel.app/",
+    githubUrl: "https://github.com/Heaven-TS/Full-stack-Modern-Ecommerce",
     images: [
       { url: "https://api.microlink.io/?url=https://modern-commerce-site.netlify.app/&screenshot=true&meta=false&embed=screenshot.url" },
     ],
@@ -371,7 +371,7 @@ export const worksData: WorkData[] = [
     description:
       "Movie streaming platform with real-time search, genre filtering, watchlists, and a clean cinema-style UI. Integrates with external media APIs.",
     liveUrl: "https://www.weflix.app/",
-    githubUrl: "https://github.com/ClaerDev/Free-Movie-Streaming-Website",
+    githubUrl: "https://github.com/Heaven-TS/Full-stack-Free-Movie-Streaming-Website",
     images: [
       { url: "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80" },
     ],
@@ -380,16 +380,16 @@ export const worksData: WorkData[] = [
   },
   {
     id: "w10",
-    title: "Teamora — Multi-Tenant Project Management",
+    title: "MindForge — AI Photo Generation Platform",
     description:
-      "ERP-style multi-tenant project management platform with team workspaces, task tracking, role-based access control, and real-time updates.",
-    liveUrl: "https://teamora.vercel.app",
-    githubUrl: "https://github.com/ClaerDev/Teamora",
+      "AI-powered photo generation platform with intelligent image creation, style transfer, and automated creative workflows.",
+    liveUrl: "https://mindforgee.vercel.app/",
+    githubUrl: "https://github.com/Heaven-TS/AI--Photo-Generation-Platform",
     images: [
       { url: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80" },
     ],
-    technologies: ["Django", "DRF", "React", "Redux", "PostgreSQL", "Redis"],
-    workTabs: [{ tab: "All" }, { tab: "Full-Stack" }],
+    technologies: ["Next.js", "OpenAI API", "Stable Diffusion", "PostgreSQL"],
+    workTabs: [{ tab: "All" }, { tab: "AI" }],
   },
   {
     id: "w11",
@@ -397,7 +397,7 @@ export const worksData: WorkData[] = [
     description:
       "Full-featured online course platform with video lessons, Stripe payments, progress tracking, and instructor dashboards. Built with Next.js 15 and Drizzle ORM.",
     liveUrl: "https://coode-platform.vercel.app",
-    githubUrl: "https://github.com/ClaerDev/coode",
+    githubUrl: "https://github.com/Heaven-TS/Full-stack-Online-Course-Platform",
     images: [
       { url: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80" },
     ],
@@ -410,9 +410,9 @@ export const worksData: WorkData[] = [
     description:
       "Comprehensive full-stack e-commerce platform inspired by Amazon. Features include product catalog, shopping cart, user authentication, order management, and payment processing.",
     liveUrl: "https://amazoning.onrender.com/",
-    githubUrl: "https://github.com/ClaerDev/e-commerce-full-stack-project",
+    githubUrl: "https://github.com/Heaven-TS/Full-stack-Ecommerce",
     images: [
-      { url: "https://api.microlink.io/?url=https://amazoning.onrender.com/&screenshot=true&meta=false&embed=screenshot.url" },
+      { url: "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80" },
     ],
     technologies: ["React", "Node.js", "Express", "MongoDB", "Stripe"],
     workTabs: [{ tab: "All" }, { tab: "Full-Stack" }],
@@ -446,7 +446,7 @@ export const worksData: WorkData[] = [
     workTabs: [{ tab: "All" }, { tab: "Web Design" }],
   },
   {
-    id: "w14",
+    id: "w15",
     title: "Tsubaki Music School — Online Lessons",
     description:
       "Large-scale music school website covering all 23 Tokyo wards. Instrument search, lesson booking system, and instructor profiles across hundreds of locations.",
@@ -459,7 +459,7 @@ export const worksData: WorkData[] = [
     workTabs: [{ tab: "All" }, { tab: "Web Design" }],
   },
   {
-    id: "w15",
+    id: "w16",
     title: "Dress Atelier — Wedding Dress Shop",
     description:
       "Sophisticated bridal boutique website for a Sapporo wedding dress shop. Gallery, rental plans, ceremony packages, and photo plan pages with a luxurious aesthetic.",
@@ -472,7 +472,7 @@ export const worksData: WorkData[] = [
     workTabs: [{ tab: "All" }, { tab: "Web Design" }],
   },
   {
-    id: "w16",
+    id: "w17",
     title: "Flower Web Shop — Fashion EC",
     description:
       "Official online store for the Flower fashion brand. Seasonal lookbooks, layered-style collections, and a seamless shopping experience for women's apparel.",
@@ -485,20 +485,20 @@ export const worksData: WorkData[] = [
     workTabs: [{ tab: "All" }, { tab: "Web Design" }],
   },
   {
-    id: "w17",
+    id: "w18",
     title: "Ririmew — Japanese Cosmetics",
     description:
       "Official website for Ririmew, a popular Japanese cosmetics brand. Product launches, makeup tutorials, colour lookbooks, and a full e-commerce catalogue.",
     liveUrl: "https://www.ririmew.com/",
     githubUrl: "",
     images: [
-      { url: "https://api.microlink.io/?url=https://www.ririmew.com/&screenshot=true&meta=false&embed=screenshot.url" },
+      { url: "https://i.ibb.co/VpQNzSVw/Ririmew.png" },
     ],
     technologies: ["Shopify", "Liquid", "CSS", "JavaScript"],
     workTabs: [{ tab: "All" }, { tab: "Web Design" }],
   },
   {
-    id: "w18",
+    id: "w19",
     title: "Gelato Pique — Lifestyle Brand",
     description:
       "Premium lifestyle and loungewear brand website. Clean, minimal design with seasonal collections, lookbooks, and an integrated online shop experience.",
@@ -511,7 +511,7 @@ export const worksData: WorkData[] = [
     workTabs: [{ tab: "All" }, { tab: "Web Design" }],
   },
   {
-    id: "w19",
+    id: "w20",
     title: "Studio Tremo — Creative Studio",
     description:
       "Portfolio and services website for a creative studio. Minimal, editorial design showcasing photography, branding, and video production work.",
@@ -524,53 +524,53 @@ export const worksData: WorkData[] = [
     workTabs: [{ tab: "All" }, { tab: "Web Design" }],
   },
   {
-    id: "w20",
+    id: "w21",
     title: "HK Wedding — Bridal Studio",
     description:
       "Elegant wedding studio website offering photo, dress, and ceremony planning services. Soft, romantic aesthetic with gallery showcases and booking flow.",
     liveUrl: "https://www.hk-wedding.jp/",
     githubUrl: "",
     images: [
-      { url: "https://api.microlink.io/?url=https://www.hk-wedding.jp/&screenshot=true&meta=false&embed=screenshot.url" },
-    ],
-    technologies: ["WordPress", "CSS", "JavaScript"],
-    workTabs: [{ tab: "All" }, { tab: "Web Design" }],
-  },
-  {
-    id: "w21",
-    title: "Ogiya Wedding — Wedding Hall",
-    description:
-      "Wedding hall and banquet venue website with ceremony plan showcases, venue galleries, and a comprehensive reservation and consultation system.",
-    liveUrl: "https://ogiya-wedding.jp/",
-    githubUrl: "",
-    images: [
-      { url: "https://api.microlink.io/?url=https://ogiya-wedding.jp/&screenshot=true&meta=false&embed=screenshot.url" },
+      { url: "https://i.ibb.co/mrqvD2HR/HKwedding.png" },
     ],
     technologies: ["WordPress", "CSS", "JavaScript"],
     workTabs: [{ tab: "All" }, { tab: "Web Design" }],
   },
   {
     id: "w22",
-    title: "Ecru's Pose — Bridal Photography",
+    title: "Ogiya Wedding — Wedding Hall",
     description:
-      "Bridal photo studio website with a soft, sophisticated design. Features photo plan options, couple galleries, and an online appointment booking system.",
-    liveUrl: "https://www.ecruspose.jp/",
+      "Wedding hall and banquet venue website with ceremony plan showcases, venue galleries, and a comprehensive reservation and consultation system.",
+    liveUrl: "https://ogiya-wedding.jp/",
     githubUrl: "",
     images: [
-      { url: "https://api.microlink.io/?url=https://www.ecruspose.jp/&screenshot=true&meta=false&embed=screenshot.url" },
+      { url: "https://i.ibb.co/ymxndhpV/Ogiya.png" },
     ],
     technologies: ["WordPress", "CSS", "JavaScript"],
     workTabs: [{ tab: "All" }, { tab: "Web Design" }],
   },
   {
     id: "w23",
+    title: "Ecru's Pose — Bridal Photography",
+    description:
+      "Bridal photo studio website with a soft, sophisticated design. Features photo plan options, couple galleries, and an online appointment booking system.",
+    liveUrl: "https://www.ecruspose.jp/",
+    githubUrl: "",
+    images: [
+      { url: "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=800&q=80" },
+    ],
+    technologies: ["WordPress", "CSS", "JavaScript"],
+    workTabs: [{ tab: "All" }, { tab: "Web Design" }],
+  },
+  {
+    id: "w24",
     title: "Kuraudia Holdings — Bridal Group",
     description:
       "Corporate website for a major Japanese bridal industry holding company. Clean corporate design presenting group brands, IR information, and company overview.",
     liveUrl: "https://www.kuraudia.holdings/",
     githubUrl: "",
     images: [
-      { url: "https://api.microlink.io?url=https%3A%2F%2Fwww.kuraudia.holdings%2F&screenshot=true&meta=false&embed=screenshot.url" },
+      { url: "https://i.ibb.co/GQXDCdwv/Kuraudia.png" },
     ],
     technologies: ["HTML", "CSS", "JavaScript"],
     workTabs: [{ tab: "All" }, { tab: "Web Design" }],
@@ -644,7 +644,7 @@ export const blogPosts: BlogPost[] = [
     category: "AI",
     date: "May 2025",
     readTime: "6 min read",
-    coverImage: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80",
+    coverImage: "https://api.microlink.io/?url=https://lumore.vercel.app/&screenshot=true&meta=false&embed=screenshot.url",
     tags: ["Next.js", "AI", "E-Commerce", "TypeScript"],
   },
   {
@@ -692,7 +692,7 @@ export const blogPosts: BlogPost[] = [
     category: "Full-Stack",
     date: "Jan 2025",
     readTime: "5 min read",
-    coverImage: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&q=80",
+    coverImage: "https://api.microlink.io/?url=https://site-weding.netlify.app/&screenshot=true&meta=false&embed=screenshot.url",
     tags: ["React", "UX", "Performance", "JavaScript"],
   },
   {
@@ -704,7 +704,7 @@ export const blogPosts: BlogPost[] = [
     category: "Full-Stack",
     date: "Dec 2024",
     readTime: "7 min read",
-    coverImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&q=80",
+    coverImage: "https://api.microlink.io/?url=https://modern-commerce-site.netlify.app/&screenshot=true&meta=false&embed=screenshot.url",
     tags: ["React", "Node.js", "Stripe", "MongoDB"],
   },
   {
@@ -752,7 +752,7 @@ export const blogPosts: BlogPost[] = [
     category: "Full-Stack",
     date: "Aug 2024",
     readTime: "9 min read",
-    coverImage: "https://api.microlink.io/?url=https://amazoning.onrender.com/&screenshot=true&meta=false&embed=screenshot.url",
+    coverImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80",
     tags: ["React", "Node.js", "Express", "MongoDB", "Stripe"],
   },
   {
@@ -767,7 +767,7 @@ export const blogPosts: BlogPost[] = [
     tags: ["Web Design", "E-Commerce", "CSS", "JavaScript"],
   },
   {
-    id: "b13",
+    id: "b14",
     title: "Senya Gafu: Designing an Immersive Japanese Cultural Experience Site",
     excerpt: "Building the website for a samurai and traditional arts experience brand — merging historical aesthetics with modern web storytelling and booking flows.",
     content: `Senya Gafu offers sword, Zen, and tea ceremony experiences at temples and dojos across Japan. The website needed to transport visitors into that world before they ever booked.\n\n**Storytelling Layout**\nEach experience page opens with full-bleed photography, followed by descriptive copy written in both poetic Japanese and clear English. The scroll journey mirrors the experience itself — unhurried, deliberate.\n\n**Venue Showcases**\nThree distinct venue types (temple, urban dojo, rural farmhouse) each have dedicated pages with atmosphere photography, access maps, and available experience menus.\n\n**Booking Integration**\nA reservation form connects to an external booking system. Date availability is fetched via API so guests see real-time slot availability without leaving the page.`,
@@ -818,7 +818,7 @@ export const blogPosts: BlogPost[] = [
     category: "Web Design",
     date: "Mar 2025",
     readTime: "5 min read",
-    coverImage: "https://api.microlink.io/?url=https://www.ririmew.com/&screenshot=true&meta=false&embed=screenshot.url",
+    coverImage: "https://i.ibb.co/VpQNzSVw/Ririmew.png",
     tags: ["Web Design", "Shopify", "Liquid", "Cosmetics"],
   },
   {
@@ -851,7 +851,7 @@ export const blogPosts: BlogPost[] = [
     category: "Web Design",
     date: "Dec 2024",
     readTime: "5 min read",
-    coverImage: "https://api.microlink.io/?url=https://www.hk-wedding.jp/&screenshot=true&meta=false&embed=screenshot.url",
+    coverImage: "https://i.ibb.co/mrqvD2HR/HKwedding.png",
     tags: ["Web Design", "WordPress", "CSS", "Bridal"],
   },
   {
@@ -862,7 +862,7 @@ export const blogPosts: BlogPost[] = [
     category: "Web Design",
     date: "Nov 2024",
     readTime: "5 min read",
-    coverImage: "https://api.microlink.io/?url=https://ogiya-wedding.jp/&screenshot=true&meta=false&embed=screenshot.url",
+    coverImage: "https://i.ibb.co/ymxndhpV/Ogiya.png",
     tags: ["Web Design", "WordPress", "PHP", "Bridal"],
   },
   {
@@ -873,7 +873,7 @@ export const blogPosts: BlogPost[] = [
     category: "Web Design",
     date: "Oct 2024",
     readTime: "5 min read",
-    coverImage: "https://api.microlink.io/?url=https://www.ecruspose.jp/&screenshot=true&meta=false&embed=screenshot.url",
+    coverImage: "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=800&q=80",
     tags: ["Web Design", "WordPress", "JavaScript", "Bridal"],
   },
   {
@@ -884,7 +884,7 @@ export const blogPosts: BlogPost[] = [
     category: "Web Design",
     date: "Sep 2024",
     readTime: "5 min read",
-    coverImage: "https://api.microlink.io?url=https%3A%2F%2Fwww.kuraudia.holdings%2F&screenshot=true&meta=false&embed=screenshot.url",
+    coverImage: "https://i.ibb.co/GQXDCdwv/Kuraudia.png",
     tags: ["Web Design", "HTML", "CSS", "Corporate"],
   },
 ]
